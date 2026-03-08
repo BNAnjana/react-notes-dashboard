@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  margin: 15px;
+  width: 30%;
+}
+
+button {
+  padding: 10px;
+  font-size: medium;
+  background-color: rgb(32, 176, 32);
+  color: #fff;
+  border: 1px solid green;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: green;
+}
